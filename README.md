@@ -1,2 +1,75 @@
-# operations-systems-portfolio
-Portfolio of real-world operations improvement, CRM implementation, revenue assurance, data quality, analytics, and business systems projects. Includes anonymized case studies and hands-on technical demonstrations.
+
+# Operations & Revenue Systems | Portfolio
+
+**Senior Analyst | Energy Operations | CRM Implementation | Revenue Operations | Data Quality**
+
+## About Me
+
+I'm a Senior Analyst with experience in Australian energy operations, CRM implementation, operational quality assurance, process improvement, and business development systems.
+
+My work focuses on solving operational problems: fragmented information, unclear ownership, inconsistent data, delayed follow-ups, and processes that don't reliably lead to business outcomes.
+
+I enjoy investigating complex issues, designing practical systems, and turning messy workflows into structured, measurable operations.
+
+This portfolio brings together my professional experience and hands-on technical projects.
+
+## Professional Case Studies
+
+### 1. Commercial Energy Account Investigation & Recovery
+**Focus:** Energy Operations | Process Improvement | Case Management
+
+Developed and applied a structured approach to investigating unresolved commercial energy accounts.
+
+The work involved account-history analysis, stakeholder research, evidence verification, follow-up management, escalation coordination, and operational performance tracking.
+
+**Case study:** In preparation. A public-safe reconstruction will include a workflow, fictional account examples, and management reporting.
+
+### 2. CRM Implementation & Operational Transformation
+**Focus:** Zoho CRM | Data Migration | Process Design
+
+Worked on CRM structure, operational tracking, data migration, workflow requirements, reporting, documentation, and user enablement.
+
+**Case study:** In preparation. The original system is no longer available, so its relevant architecture will be reconstructed using fictional data.
+
+### 3. Energy Operations Quality Assurance
+**Focus:** Revenue Assurance | Data Reconciliation | Quality Controls
+
+Performed operational QA across customer records, account balances, payments, activity posting, system synchronization, and customer communications.
+
+Investigated discrepancies, documented exceptions, and supported reliable operational decisions.
+
+**Case study:** In preparation. A synthetic reconciliation and exception-reporting demonstration will be developed.
+
+### 4. Business Development & Revenue Operations
+**Focus:** Go-to-Market Strategy | CRM Pipeline Design | Sales Operations
+
+Designed lead research, qualification, outreach, follow-up, pipeline tracking, and business handoff frameworks for B2B business development.
+
+**Case study:** In preparation. The work will distinguish completed activities from proposed or untested strategies.
+
+## Hands-On Technical Projects
+
+### Asterly CRM Data Quality Lab
+**Tools:** Google Sheets | Salesforce | HubSpot (planned)
+
+A fictional SaaS CRM project exploring data validation, account-contact relationships, sales opportunities, and migration readiness.
+
+Completed guided spreadsheet checks for duplicate identifiers, missing company references, and import exceptions. Created linked Account, Contact, and Opportunity records in a Salesforce practice environment.
+
+**Status:** In progress. Reproducible sample files and verified documentation will be added.
+
+## Skills & Tools
+
+- **CRM:** Salesforce, Zoho CRM, HubSpot
+- **Operations:** Investigation, process improvement, quality assurance, stakeholder coordination
+- **Data & Reporting:** Excel, Google Sheets, Power BI, SQL (developing)
+- **Revenue Operations:** Pipeline management, follow-ups, handoffs, commercial reporting
+- **Systems:** Data validation, migration planning, documentation, integration fundamentals
+
+## Portfolio Notes
+
+Historical work is summarized from professional experience. Technical demonstrations use fictional or reconstructed data.
+
+Confidential customer information, internal company documents, private system screenshots, and proprietary materials are not published here.
+
+This portfolio is being developed and expanded with practical projects, supporting evidence, and documented test results.
