@@ -38,7 +38,7 @@ Performed operational QA across customer records, account balances, payments, ac
 
 Investigated discrepancies, documented exceptions, and supported reliable operational decisions.
 
-**Case study:** In preparation. A synthetic reconciliation and exception-reporting demonstration will be developed.
+**Case study:** [View Energy Operations Quality Assurance & Revenue Protection](case-studies/energy-operations-quality-assurance.md) — Includes QA workflows, a synthetic reconciliation example, spreadsheet formulas, and a risk-control matrix.
 
 ### 4. Business Development & Revenue Operations
 **Focus:** Go-to-Market Strategy | CRM Pipeline Design | Sales Operations
