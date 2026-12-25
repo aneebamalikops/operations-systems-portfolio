@@ -14,6 +14,12 @@ Change DEMO-002's billing balance in C3 from 580 to 780:
 the expected summary becomes 3 matched, 2 review, 1 missing reference,
 and 150 total absolute difference. Restore C3 to 580 afterwards.
 
+## Baseline Screenshot
+
+![Reconciliation baseline showing six synthetic accounts, two matches, three discrepancies, one missing reference and total absolute difference of 350](energy-qa-reconciliation-baseline.png)
+
+Baseline results from the downloaded Excel workbook.
+
 ## How to reproduce
 
 1. Download the CSV and import it into Excel or Google Sheets.
