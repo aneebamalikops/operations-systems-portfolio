@@ -22,7 +22,7 @@ Developed and applied a structured approach to investigating unresolved commerci
 
 The work involved account-history analysis, stakeholder research, evidence verification, follow-up management, escalation coordination, and operational performance tracking.
 
-**Case study:** In preparation. A public-safe reconstruction will include a workflow, fictional account examples, and management reporting.
+ **Read the case study:** [Commercial Energy Account Recovery](case-studies/energy-account-recovery.md)
 
 ### 2. CRM Implementation & Operational Transformation
 **Focus:** Zoho CRM | Data Migration | Process Design
