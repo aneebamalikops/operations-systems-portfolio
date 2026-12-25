@@ -83,6 +83,26 @@ The improved working method followed a repeatable sequence:
 
 **Review → Investigate → Validate → Contact → Follow Up → Escalate → Confirm Outcome**
 
+### Reconstructed Investigation Workflow
+
+```mermaid
+flowchart TD
+    A["Review account history"] --> B["Investigate and validate evidence"]
+    B --> C{"Evidence sufficient?"}
+    C -- No --> D["Collect missing information"]
+    D --> B
+    C -- Yes --> E["Contact verified stakeholder"]
+    E --> F{"Issue resolved?"}
+    F -- Yes --> G["Confirm and record outcome"]
+    F -- No --> H["Follow up or escalate"]
+    H --> I{"Decision received?"}
+    I -- No --> H
+    I -- Yes --> G
+```
+
+*Illustrative reconstruction of the working approach, not a deployed automated workflow.*
+
+
 Each stage answered a specific business question.
 
 | Stage | Business question |
