@@ -29,7 +29,7 @@ The work involved account-history analysis, stakeholder research, evidence verif
 
 Worked on CRM structure, operational tracking, data migration, workflow requirements, reporting, documentation, and user enablement.
 
-**Case study:** In preparation. The original system is no longer available, so its relevant architecture will be reconstructed using fictional data.
+**Case study:** [View Zoho CRM Implementation & Operational Transformation](case-studies/zoho-crm-implementation.md) — Includes system architecture, data modeling, workflow automation, governance, and illustrative reporting.
 
 ### 3. Energy Operations Quality Assurance
 **Focus:** Revenue Assurance | Data Reconciliation | Quality Controls
