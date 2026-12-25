@@ -45,7 +45,7 @@ Investigated discrepancies, documented exceptions, and supported reliable operat
 
 Designed lead research, qualification, outreach, follow-up, pipeline tracking, and business handoff frameworks for B2B business development.
 
-**Case study:** In preparation. The work will distinguish completed activities from proposed or untested strategies.
+**Case study:** [View Business Development & Revenue Operations](case-studies/business-development-revenue-operations.md) — Includes prospect qualification, outreach workflows, CRM pipeline design, and delivery handover planning.
 
 ## Hands-On Technical Projects
 
