@@ -4,6 +4,15 @@ A six-record synthetic dataset demonstrating balance reconciliation.
 No real customer or employer data is included.
 
 [View the CSV](energy-qa-reconciliation.csv)
+[Download the formula-based Excel workbook](energy-qa-reconciliation.xlsx?raw=true)
+
+The workbook includes difference calculations, status classification,
+absolute differences and summary counts. Baseline results were checked
+in Google Sheets and the downloaded Excel copy.
+
+Change DEMO-002's billing balance in C3 from 580 to 780:
+the expected summary becomes 3 matched, 2 review, 1 missing reference,
+and 150 total absolute difference. Restore C3 to 580 afterwards.
 
 ## How to reproduce
 
