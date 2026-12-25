@@ -3,8 +3,8 @@
 A six-record synthetic dataset demonstrating balance reconciliation.
 No real customer or employer data is included.
 
-[View the CSV](energy-qa-reconciliation.csv)
-[Download the formula-based Excel workbook](energy-qa-reconciliation.xlsx?raw=true)
+- [View the CSV](energy-qa-reconciliation.csv)
+- [Download the formula-based Excel workbook](energy-qa-reconciliation.xlsx?raw=true)
 
 The workbook includes difference calculations, status classification,
 absolute differences and summary counts. Baseline results were checked
