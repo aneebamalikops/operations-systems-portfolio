@@ -242,6 +242,7 @@ flowchart TD
 ---
 
 ## 9. Synthetic Reconciliation Demonstration
+[View the synthetic CSV dataset](../datasets/energy-qa-reconciliation.csv) | [Reproduction steps and expected results](../datasets/README.md)
 
 The following example contains fictional accounts and balances.
 
